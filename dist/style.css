@@ -4,21 +4,19 @@ body {
 }
 */ Navbar */
 .navbar {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+  display: flex;
   background-color: #212121;
-  display: block;
 }
-.navbar li a {
-  display: block;
+
+.navbar a {
   color: white;
-  padding: 14px 16px;
+  padding: 14px 20px;
   text-decoration: none;
+  text-align: center;
 }
-.navbar li a:hover:not(.active) {
-  background-color: #111111;
+
+.navbar a:hover {
+  background-color: #424242;
+  color: black;
 }
-.navbar li a.active {
-  background-color: #2962FF;
-}
+
