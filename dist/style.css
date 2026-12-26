@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+*/ Navbar */
+.navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  background-color: #212121;
+  display: flex;
+}
+.navbar li a {
+  display: block;
+  color: white;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.navbar li a:hover:not(.active) {
+  background-color: #111111;
+}
+.navbar li a.active {
+  background-color: #2962FF;
+}
