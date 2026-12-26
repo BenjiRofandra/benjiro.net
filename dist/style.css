@@ -30,7 +30,7 @@ body {
 /* Header */
 header {
   padding: 60px;
-  text-align: ;
+  text-align: none;
   background: #2962FF;
   color: white;
 }
