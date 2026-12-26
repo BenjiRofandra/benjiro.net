@@ -8,7 +8,7 @@ body {
   margin: 0;
   padding: 0;
   background-color: #212121;
-  display: flex;
+  display: block;
 }
 .navbar li a {
   display: block;
