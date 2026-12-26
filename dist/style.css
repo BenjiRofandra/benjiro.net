@@ -16,7 +16,7 @@ body {
 .navbar a {
   float: left;
   display: block;
-  color: #f2f2f2;
+  color: #212121;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
@@ -24,12 +24,12 @@ body {
 }
 
 .navbar a:hover {
-  background-color: #ddd;
+  background-color: #EEE;
   color: black;
 }
 
 .navbar a.active {
-  background-color: #3779ed;
+  background-color: #2962FF;
   color: white;
 }
 
@@ -47,6 +47,13 @@ body {
 
 /* Header */
 header {
+  padding: 60px;
+  text-align: none;
+  background: #f5f5f5;
+  color: white;
+}
+
+.hero-header {
   padding: 60px;
   text-align: none;
   background: #2962FF;
