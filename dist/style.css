@@ -49,15 +49,15 @@ body {
 header {
   padding: 60px;
   text-align: none;
-  background: #F5F5F5;
-  color: #212121;
+  background: #212121;
+  color: #FFF;
 }
 
 .hero-header {
   padding: 60px;
   text-align: none;
-  background: #212121;
-  color: white;
+  background: #F5F5F5;
+  color: 212121;
 }
 
 /* Column container */
