@@ -48,6 +48,19 @@ body,p,b,strong,a,span,div {
     display: block;
   }
 }
+@media screen and (max-width: 600px) {
+  .navbar.responsive {position: relative;}
+  .navbar.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .navbar.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
 
 /* Header */
 header {
