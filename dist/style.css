@@ -94,6 +94,17 @@ footer {
   background: #ddd;
 }
 
+.footer-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+  padding: 5px;
+  gap: 5px;
+}
+.footer-container div {
+  color: white;
+  padding: 10px;
+  text-align: none;
+}
 /* Responsive layout - when the screen is less than 700px wide, make the two columns stack on top of each other instead of next to each other */
 @media screen and (max-width: 700px) {
   .container, .navbar {   
