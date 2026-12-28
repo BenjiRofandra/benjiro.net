@@ -72,9 +72,10 @@ header {
 
 .hero-header {
   padding: 60px;
-  text-align: none;
-  background: #F5F5F5;
-  color: 212121;
+  background-image: url('img_girl.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;  
+  background-size: cover;
 }
 
 /* Column container */
