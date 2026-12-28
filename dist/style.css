@@ -126,3 +126,19 @@ footer {
     flex-direction: column;
   }
 }
+
+.social-button {
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+.twitter-button {
+  background-color: #00A2F5;
+  background-image: linear-gradient(to bottom left, #00A2F5, #1DA1F3);
+}
