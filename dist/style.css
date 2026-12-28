@@ -71,7 +71,7 @@ header {
 }
 
 .hero-header {
-  padding: 60px;
+  height: 100px;
   background-image: url('site-content/img/background-diamond.jpg');
   background-repeat: no-repeat;
   background-attachment: fixed;  
