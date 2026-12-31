@@ -8,72 +8,31 @@
       <link href="https://fonts.googleapis.com/css2?family=Montserrat" rel="stylesheet">
       <link rel="stylesheet" href="dist/style.css">
       <link rel="stylesheet" href="dist/w3.css">
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     </head>
     <body>
 
 <!-- Navigation Bar -->
-<div class="navbar" id="topnav">
-  <a class="active" href="#">Benjiro</a>
-  <a href="#" style="float:right;">Games</a>
-  <a href="#" style="float:right;">About</a>
-  <a href="#" style="float:right;">Press</a>
-  <a href="#" style="float:right;">Contact</a>
-  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
-    <i class="fa fa-bars"></i>
-  </a>
-</div>
-<script>
-  // Navigation Bar
-  function myFunction() {
-  var x = document.getElementById("topnav");
-  if (x.className === "navbar") {
-    x.className += " responsive";
-  } else {
-    x.className = "navbar";
-  }
-}
-</script>
-<!-- Header -->
-    <header class="hero-header">
-    </header>
-    <header>
-      <h1>The Internet of the World</h1>
-      <p>With a <b>flexible</b> layout.</p>
-    </header>
-
-    <div class="grid">
-      <div class="grid-item">
-        <img src="site-content/img/background-diamond.jpg">
-      </div>
-      <div class="grid-item">
-        <img src="site-content/img/background-diamond.jpg">
-      </div>
-      <div class="grid-item">
-        <img src="site-content/img/background-diamond.jpg">
-      </div>  
-      <div class="grid-item">
-        <img src="site-content/img/background-diamond.jpg">
-      </div>
-      <div class="grid-item">
-        <img src="site-content/img/background-diamond.jpg">
-      </div>
+    <div class="w3-bar w3-red">
+      <a href="#" class="w3-bar-item w3-button">Home</a>
+      <a href="#" class="w3-bar-item w3-button w3-hide-small">Link 1</a>
+      <a href="#" class="w3-bar-item w3-button w3-hide-small">Link 2</a>
+      <a href="#" class="w3-bar-item w3-button w3-hide-small">Link 3</a>
+      <a href="javascript:void(0)" class="fa-solid fa-bars" onclick="myFunction()">&#9776;</a>
     </div>
-      
-<!-- Footer -->
-<footer>
-<div class="flex-container">
-  <div>
-    <h2>Follow Us</h2>
-    <button class="social-button twitter-button"><i class='fa fa-twitter'></i> X</button>
-  </div>
 
-  <div>
-    <h2>Side</h2>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas sit amet pretium urna. Vivamus venenatis velit nec neque ultricies, eget elementum magna tristique.</p>
-  </div>  
-</div>
-</footer>
+    <div id="navlinks" class="w3-bar-block w3-red w3-hide w3-hide-large w3-hide-medium">
+      <a href="#" class="w3-bar-item w3-button">Link 1</a>
+      <a href="#" class="w3-bar-item w3-button">Link 2</a>
+      <a href="#" class="w3-bar-item w3-button">Link 3</a>
+    </div>
+
+    <script>
+    function myFunction() {
+      const element = document.getElementById("demo");
+      element.classList.toggle("w3-show");
+    }
+    </script>
       
     </body>
   </html>
