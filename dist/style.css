@@ -161,7 +161,7 @@ h1 {
   text-align: center;
 }
 
-.grid-item:hover {
+.grid-item img:hover {
   background-color: rgba(33, 33, 33, 0.4);
-  transition: opacity .2s ease-out;
+  transition: opacity .2s ease-in;
 }
